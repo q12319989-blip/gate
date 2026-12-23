@@ -72,7 +72,7 @@ jobs:
         run: |
           mkdir -p site
           cp public/nodes.txt site/nodes.txt
-          cp public/index.html public/data.json site/index.html
+          cp public/index.html public/data.json site/
 
       - name: Configure Pages
         uses: actions/configure-pages@v6
